@@ -36,3 +36,7 @@ The full write-up, including priors, group means and LDA coefficients, is in
 pip install -r requirements.txt
 python lda_qda_smarket.py
 ```
+
+## License
+
+Code under the [MIT License](LICENSE). `smarket.csv` is the Smarket dataset from the ISLR book and stays under its original terms.
