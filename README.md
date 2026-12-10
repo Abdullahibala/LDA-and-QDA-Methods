@@ -1,14 +1,9 @@
 # LDA vs QDA on the Smarket stock data
 
-Homework for Machine Learning and Pattern Recognition (Bahçeşehir University). It predicts whether
-the S&P 500 went **Up** or **Down** on a given day from the previous two days' returns (`Lag1`,
-`Lag2`), the classic ISLR chapter 4 exercise.
-
-## Setup
-
-- Data: `smarket.csv` (daily S&P 500 returns, 2001–2005).
-- Train on 2001–2004, test on 2005 (252 trading days).
-- Features: `Lag1`, `Lag2`.
+A comparison of Linear and Quadratic Discriminant Analysis on the classic ISLR chapter 4
+exercise: predict whether the S&P 500 went **Up** or **Down** on a given day from the previous
+two days' returns (`Lag1`, `Lag2`). Homework for Machine Learning and Pattern Recognition
+(Bahçeşehir University).
 
 ## Results
 
@@ -27,8 +22,15 @@ LDA            QDA
 
 Both models lean towards predicting Up. Two lagged returns carry little signal, so neither is
 far above chance. This matches the result in ISLR.
+
 The full write-up, including priors, group means and LDA coefficients, is in
 [`report.pdf`](report.pdf).
+
+## Setup
+
+- Data: `smarket.csv` (daily S&P 500 returns, 2001–2005).
+- Train on 2001–2004, test on 2005 (252 trading days).
+- Features: `Lag1`, `Lag2`.
 
 ## Run it
 
@@ -39,4 +41,5 @@ python lda_qda_smarket.py
 
 ## License
 
-Code under the [MIT License](LICENSE). `smarket.csv` is the Smarket dataset from the ISLR book and stays under its original terms.
+Code under the [MIT License](LICENSE). `smarket.csv` is the Smarket dataset from the ISLR book and
+stays under its original terms.
